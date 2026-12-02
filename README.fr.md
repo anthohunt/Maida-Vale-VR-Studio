@@ -2,7 +2,11 @@
 
 # Maida Vale VR Studio
 
-**Des musiciens dans des pièces séparées jouent ensemble en réalité virtuelle, en avatars, dans une copie du Studio 4 de la BBC à Maida Vale, et entendent son acoustique mesurée.** Recherche doctorale à l'AudioLab de l'université d'York, avec BBC R&D.
+**Des musiciens dans des pièces séparées jouent ensemble en réalité virtuelle, en avatars, dans une copie du Studio 4 de la BBC à Maida Vale, et entendent son acoustique mesurée.** Recherche doctorale à l'AudioLab de l'université d'York, avec BBC R&D, 2022–2023.
+
+[Article : enregistrement d'un groupe en direct (JAES, 2023)](https://eprints.whiterose.ac.uk/206403/) · [Article : étude des avatars (AES, 2023)](https://www.aes.org/e-lib/browse.cfm?elib=22183) · [Fiche du projet](https://ingevision.cloud/?lang=fr&p=maida-vale)
+
+> Dépôt vitrine : le code source Unity est privé et n'est pas inclus ici.
 
 ![Dans le casque : le Studio 4 virtuel, les avatars de deux membres du groupe, un portail passthrough ouvert, déplacé et agrandi (version anglaise)](docs/demo.webp)
 
@@ -44,4 +48,6 @@
 
 **Anthony Hunt** · [ingevision.cloud](https://ingevision.cloud/?lang=fr&p=maida-vale) · [LinkedIn](https://www.linkedin.com/in/anthony-hunt-3948a9196) · [GitHub](https://github.com/anthohunt)
 
-Le code est privé ; ce dépôt le présente.
+## Licence
+
+Aucune licence n'est accordée. Le code source est privé ; les textes et images de ce dépôt sont © Anthony Hunt, tous droits réservés.
